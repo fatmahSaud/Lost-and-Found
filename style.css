@@ -1,0 +1,298 @@
+/* General Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background-color: #17365d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: #244a73;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #3f6f9f;
+}
+
+/* Main Content */
+
+section,
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h2 {
+    color: #17365d;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #244a73;
+}
+
+/* Paragraphs */
+
+p {
+    line-height: 1.6;
+}
+
+/* Buttons */
+
+.button,
+.btn {
+    display: inline-block;
+    background-color: #244a73;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 10px 18px;
+    margin: 8px 5px 8px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button:hover,
+.btn:hover {
+    background-color: #17365d;
+}
+
+/* How It Works */
+
+.how-it-works {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.how-it-works div {
+    background-color: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 200px;
+    border-radius: 8px;
+}
+
+/* Search Area */
+
+.search-area {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Search button next to the search fields */
+.search-area .btn {
+    align-self: flex-end;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+/* Tables */
+
+.table-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    overflow-x: auto;
+}
+
+.item-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.item-table th {
+    background-color: #244a73;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.item-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.item-table tr:hover {
+    background-color: #f0f4f8;
+}
+
+/* Edit and Delete buttons in the table */
+
+.actions {
+    white-space: nowrap;
+}
+
+.item-table td a {
+    display: inline-block;
+    color: #244a73;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    margin-right: 5px;
+    border: 1px solid #244a73;
+    border-radius: 5px;
+}
+
+.item-table td a:hover {
+    background-color: #244a73;
+    color: white;
+}
+
+.item-table td button {
+    color: #a12622;
+    background-color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 12px;
+    border: 1px solid #a12622;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.item-table td button:hover {
+    background-color: #a12622;
+    color: white;
+}
+
+/* Forms */
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+form .form-group {
+    margin-bottom: 18px;
+}
+
+/* Delete form inside the table */
+.inline-form {
+    display: inline;
+    background: none;
+    padding: 0;
+}
+
+/* Success and Error Messages */
+
+.success-msg {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.error-msg {
+    background-color: #fdecea;
+    color: #a12622;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .how-it-works {
+        flex-direction: column;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+}
+.step-icon {
+    width: 80px;
+    height: 80px;
+    display: block;
+    margin: 0 auto 10px;
+}
