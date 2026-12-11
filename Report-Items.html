@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>University Lost &amp; Found</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="PJS.js" defer></script>
+    </head>
+    <body>
+      <!-- Header-->
+      <header>
+       <div class="header-box"> 
+        <nav>
+         <a href="HomePage.html">Home</a>
+         <a href="Lost-items.html">Lost Items</a>
+         <a href="Found-Items.html">Found Items</a>
+         <a href="Report-Items.html" class="active"> Report Items</a>
+         </nav>
+        </div>
+      </header>
+       <!--page Header-->
+      <section class="page-heder">
+        <h1> Report Items</h1>
+        <p> Report a lost or found item around the University.</p>
+      </section>
+    
+       <!--Report form--> 
+
+      <section class="container">
+
+       <form method="POST"> 
+
+       <div class="form-group">
+
+       <label for="name"> Name:</label>
+
+       <input type="text" id="name" name="name" placeholder="Enter your name">
+
+        </div>
+
+       <div class="form-group">
+
+       <label for="purpose"> Purpose:</label>
+
+       <input type="text" id="purpose" name="purpose"
+
+             placeholder="Enter the purpose of the reprt">
+
+       </div>
+
+       <div class="form-group">
+
+      <label for="report-type"> Report type:</label>
+
+      <select id="report-type" name="report-type">
+
+        <option value=""> Select report type</option>
+
+        <option value="lost"> lost item</option>
+
+        <option value="found"> found item</option>
+
+      </select> 
+
+    </div>
+
+    <div class="form-group">
+
+      <label for="location"> Location:</label>
+
+      <input type="text" id="location" name="location"
+
+             placeholder="Enter the location">
+
+    </div>
+
+    <div class="form-group">
+
+      <label for="date"> Date:</label>
+
+      <input type="date" id="date" name="date">
+
+    </div>
+
+    <div class="form-group">
+
+      <label for="contact"> Contact Method:</label>
+
+      <input type="text" id="contact" name="contact"
+
+             placeholder="Enter your email or phone number">
+
+    </div>
+
+    <button type="submit" class="btn"> submit report</button>
+
+    <?php if ($message !== "") { ?>
+
+        <p style="color: <?php echo $color; ?>;">
+
+            <?php echo htmlspecialchars($message); ?>
+
+        </p>
+
+    <?php } ?>
+
+    </form>
+
+</section> 
+
+<!--Footer-->
+
+<footer> 
+
+    <p> &copy; 2026 FindIt - University Lose &amp; Found</p>
+
+</footer>
+
+</body>
+    
+
+</html>
