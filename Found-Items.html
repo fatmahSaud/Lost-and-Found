@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>University Lost &amp; Found</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="PJS.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+            <a href="HomePage.html">Home</a>
+            <a href="Lost-items.html">Lost Items</a>
+            <a href="Found-Items.html" class="active">Found Items</a>
+            <a href="Report-Items.html">Report Item</a>
+        </nav>
+
+    </header>
+
+    <section class="page-header">
+
+        <h1>Found Items</h1>
+
+        <p>
+            Check items that have been found around the university.
+        </p>
+
+        <div class="search-area">
+
+            <div class="form-group">
+                <label for="search">Search Item</label>
+                <input type="text" id="search" placeholder="Enter item name...">
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+
+                <select id="category">
+                    <option value="all">All Categories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Personal Items">Personal Items</option>
+                    <option value="Books">Books</option>
+                    <option value="University Items">University Items</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="table-container">
+
+            <table border="1" class="item-table">
+
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Location Found</th>
+                        <th>Date Found</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="foundItems">
+
+                    <tr data-category="Electronics">
+                        <td>White Headphones</td>
+                        <td>University Library</td>
+                        <td>20/09/2026</td>
+                        <td>Available</td>
+                    </tr>
+
+                    <tr data-category="Personal Items">
+                        <td>Wallet</td>
+                        <td>Cafeteria</td>
+                        <td>21/09/2026</td>
+                        <td>Claimed</td>
+                    </tr>
+
+                    <tr data-category="Personal Items">
+                        <td>Keys</td>
+                        <td>Building A</td>
+                        <td>22/09/2026</td>
+                        <td>Available</td>
+                    </tr>
+
+                    <tr data-category="Personal Items">
+                        <td>Water Bottle</td>
+                        <td>Gym</td>
+                        <td>23/09/2026</td>
+                        <td>Available</td>
+                    </tr>
+
+                    <tr data-category="Books">
+                        <td>Notebook</td>
+                        <td>Library</td>
+                        <td>24/09/2026</td>
+                        <td>Claimed</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            <a href="Report-Items.html" class="btn">
+                Report a Found Item
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            &copy; 2026 FindIt - University Lost &amp; Found
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
